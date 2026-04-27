@@ -1,0 +1,10 @@
+{
+    "Image":"magic",
+    "Name":"Splash",
+    "Description":"To add an Splash screen",
+    "Access": 900000000,
+    "Reference": "aseqbase/splash",
+    "PreInstalls": [],
+    "PostInstalls": [],
+    "MetaData":[]
+}
