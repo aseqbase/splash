@@ -1,0 +1,13 @@
+{
+    "name":"Splash",
+    "description":"To add an Splash screen",
+    "type": "package",
+    "license": "GPL-3.0-only",
+    "authors": [
+        {
+            "name": "Mohammad Fathi",
+            "email": "i@mimfa.net"
+        }
+    ],
+    "require": {}
+}
